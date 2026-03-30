@@ -1,4 +1,9 @@
 ## Hi there 👋
+My name is Olivia (she/her)! I'm at Cascadia College completing credits to transfer to UW Bothell and earn a BA in Data Visualization. I am interested in web and game development, which is why I'm taking this course. 
+
+In my free time, I enjoy playing guitar, reading, playing video games, hiking, and creating art. 
+
+Hope everyone has a great spring term! 
 
 <!--
 **canfielo/canfielo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
